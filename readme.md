@@ -101,7 +101,7 @@ optim/
 
 ```
 
-# 5. Why This Project Exists
+## 5. Why This Project Exists
 
 This project was built to:
 
